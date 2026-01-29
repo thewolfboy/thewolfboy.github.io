@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio de Wolf</title>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    </head>
+<body>
+    <main>
+        <!-- Accueil -->
+        <section class="section-hero hero-flex">
+            <div class="hero-left">
+                <h1>Hey, moi c'est Wolf <span class="emoji">👋</span></h1>
+                <p class="jaime">
+                    J’aime <span id="typed-text" data-words="l'informatique, Minecraft, la musique, les voyages"></span><span id="typed-cursor">|</span>
+                </p>
+            </div>
+            <div class="hero-right">
+                <img src="../wolf.png" alt="Photo de profil Wolf" class="photo-profil">
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section class="github-block">
+            <h2 class="section-title"><span>🛠️ Compétences</span></h2>
+            <div class="skills-container">
+                <div class="skill-box fade-in-up">
+                    <span class="emoji">🇬🇧</span>
+                    <h3>Anglais</h3>
+                    <p>Entrainement pour la Certification Cambridge B2</p>
+                </div>
+                <div class="skill-box fade-in-up">
+                    <span class="emoji">💻</span>
+                    <h3>Développement</h3>
+                    <p>Python, Java (plug-ins Minecraft), web natif...</p>
+                </div>
+                <div class="skill-box fade-in-up">
+                    <span class="emoji">🐧</span>
+                    <h3>Linux</h3>
+                    <p>Terminal Unix, utilise Zorin OS (fork de GNOME)</p>
+                </div>
+                <div class="skill-box fade-in-up">
+                    <span class="emoji">🔋</span>
+                    <h3>Electronique</h3>
+                    <p>Connaissances de base, création de schéma/PCB</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mes projets -->
+        <section class="github-block">
+            <h2 class="section-title"><span>⚙️ Mes projets</span></h2>
+            <div class="projects-container">
+                <a href="https://www.youtube.com/watch?v=4kCKAYZSln0" target="_blank"><div class="project-box">
+                    <h3>Redstone Awards 2025</h3>
+                    <p>Lauréat Concours international de Redstone (Minecraft)</p>
+                    <div class="tags">
+                        <span class="tag">Logique</span>
+                        <span class="tag">Environment 3D</span>
+                        <span class="tag">Compétition</span>
+                    </div>
+                </div></a>
+                <a href="https://pcpartpicker.com/b/jqPXsY" target="_blank"><div class="project-box">
+                    <h3>Construction de mon PC</h3>
+                    <p>Recherche et assemblage des différents composants</p>
+                    <div class="tags">
+                        <span class="tag">Recherche</span>
+                        <span class="tag">Gestion de budget</span>
+                        <span class="tag">Assemblage basique</span>
+                    </div>
+                </div></a>
+                <div class="project-box clickable" data-fancybox-trigger="macropad-gallery">
+                    <h3>Macropad 4x4 (en cours)</h3>
+                    <p>Design customisé d'un macropad 4x4 avec encodeur et écran</p>
+                    <div class="tags">
+                        <span class="tag">Design PCB</span>
+                        <span class="tag">Design 3D</span>
+                        <span class="tag">Soudure</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="github-block">
+            <h2 class="section-title"><span>💡 Pour finir</span></h2>
+            <blockquote>
+                Curieux, j'aime constamment apprendre de nouvelles choses.<br>
+                Autodidacte, j'ai acquis mes la plupart de mes compétences seul.
+            </blockquote>
+        </section>
+    </main>
+    <div style="display: none;">
+        <a data-fancybox="macropad-gallery" href="../macropad/macropad-schematic.png"></a>
+        <a data-fancybox="macropad-gallery" href="../macropad/macropad-pcb.png"></a>
+        <a data-fancybox="macropad-gallery" href="../macropad/macropad-pcb-pic.jpg"></a>
+    </div>
+
+    <script src="../main.js"></script>
+
+</body></html>
